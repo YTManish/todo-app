@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">To-Do List</div>
+    </nav>
+
+    <div class="container">
+      <div class="top-bar">
+        <h1>To-Do List</h1>
+
+        <button onclick="logout()" class="logout-btn">Logout</button>
+      </div>
+
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter task" />
+
+        <button onclick="addTask()">Add</button>
+      </div>
+
+      <div class="filters">
+        <button onclick="showAll()">All</button>
+        <button onclick="showPending()">Pending</button>
+        <button onclick="showCompleted()">Completed</button>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- Description Popup -->
+
+    <div id="descModal" class="modal">
+      <div class="modal-box">
+        <h3>Add / Edit Task</h3>
+
+        <input type="text" id="descInput" placeholder="Enter description" />
+
+        <div class="modal-buttons">
+          <button onclick="saveTask()">Save</button>
+          <button onclick="closeModal()">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
